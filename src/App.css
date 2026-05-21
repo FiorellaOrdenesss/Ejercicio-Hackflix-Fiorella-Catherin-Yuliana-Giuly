@@ -1,0 +1,73 @@
+body {
+  background-color: #141414;
+  color: white;
+  font-family: "Helvetica", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  text-align: center;
+}
+
+.header {
+  padding: 40px 20px;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)),
+    url("https://i.imgur.com/6Iej2c3.jpg");
+  background-size: cover;
+  color: white;
+}
+
+.header h1 {
+  color: #e50914;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.rating-filter {
+  margin: 30px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px; /* ← más separación entre tarjetas */
+  padding: 40px 60px; /* ← margen interior para no tocar los bordes */
+  justify-items: center;
+}
+
+.movie-card {
+  background-color: #222;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  margin: 10px;
+  font-size: 1rem;
+}
+
+.no-results {
+  margin-top: 30px;
+  font-size: 1.2rem;
+}
